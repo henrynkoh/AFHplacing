@@ -37,32 +37,34 @@ export default function NavBar() {
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-6">
             <a
-              href="#search"
+              href="/"
               className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
             >
-              Search
+              Home
             </a>
             <a
-              href="#providers"
+              href="/placement"
+              className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
+            >
+              Placement Matching
+            </a>
+            <a
+              href="/dashboard"
+              className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
+            >
+              Dashboard
+            </a>
+            <a
+              href="/providers"
               className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
             >
               Providers
             </a>
             <a
-              href="https://adultfamilyhomecouncil.org/home-finder"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-gray-700 hover:text-blue-600 font-medium transition-colors duration-200"
-            >
-              Source
-            </a>
-            <a
-              href="https://adultfamilyhomecouncil.org"
-              target="_blank"
-              rel="noopener noreferrer"
+              href="/residents/new"
               className="px-4 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg font-medium hover:from-blue-700 hover:to-purple-700 transition-all duration-200 shadow-md hover:shadow-lg transform hover:-translate-y-0.5"
             >
-              Visit AFHC
+              Add Resident
             </a>
           </div>
 
@@ -102,34 +104,39 @@ export default function NavBar() {
           <div className="md:hidden py-4 border-t border-gray-200 animate-in slide-in-from-top">
             <div className="flex flex-col space-y-3">
               <a
-                href="#search"
+                href="/"
                 className="text-gray-700 hover:text-blue-600 font-medium py-2 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
-                Search
+                Home
               </a>
               <a
-                href="#providers"
+                href="/placement"
+                className="text-gray-700 hover:text-blue-600 font-medium py-2 transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Placement Matching
+              </a>
+              <a
+                href="/dashboard"
+                className="text-gray-700 hover:text-blue-600 font-medium py-2 transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Dashboard
+              </a>
+              <a
+                href="/providers"
                 className="text-gray-700 hover:text-blue-600 font-medium py-2 transition-colors"
                 onClick={() => setIsMenuOpen(false)}
               >
                 Providers
               </a>
               <a
-                href="https://adultfamilyhomecouncil.org/home-finder"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-gray-700 hover:text-blue-600 font-medium py-2 transition-colors"
-              >
-                Source
-              </a>
-              <a
-                href="https://adultfamilyhomecouncil.org"
-                target="_blank"
-                rel="noopener noreferrer"
+                href="/residents/new"
                 className="px-4 py-2 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-lg font-medium text-center hover:from-blue-700 hover:to-purple-700 transition-all duration-200"
+                onClick={() => setIsMenuOpen(false)}
               >
-                Visit AFHC
+                Add Resident
               </a>
             </div>
           </div>

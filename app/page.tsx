@@ -99,11 +99,28 @@ export default function Home() {
 
             {/* Subtitle */}
             <p className="text-2xl md:text-3xl text-gray-800 mb-4 font-semibold max-w-3xl mx-auto leading-relaxed">
-              Connect potential homes with experienced providers
+              Systematic Resident Placement Services
             </p>
             <p className="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
-              Serving <span className="font-bold text-blue-600 text-2xl">Centralia, WA</span> and surrounding communities
+              Match patients from hospitals, rehab facilities, and other sources with appropriate AFH providers. 
+              Streamline placements for case managers, hospital managers, and providers.
             </p>
+            
+            {/* CTA Buttons */}
+            <div className="flex flex-wrap items-center justify-center gap-4 mb-12">
+              <a
+                href="/placement"
+                className="px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-xl font-bold text-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-200 shadow-xl hover:shadow-2xl transform hover:-translate-y-1"
+              >
+                Start Matching Residents
+              </a>
+              <a
+                href="/residents/new"
+                className="px-8 py-4 bg-white text-blue-600 rounded-xl font-bold text-lg border-2 border-blue-600 hover:bg-blue-50 transition-all duration-200 shadow-lg hover:shadow-xl"
+              >
+                Add New Resident
+              </a>
+            </div>
 
             {/* Feature Pills */}
             <div className="flex flex-wrap items-center justify-center gap-3 mb-12">
@@ -184,6 +201,98 @@ export default function Home() {
                 Adult Family Home Council of Washington State
               </a>
             </div>
+          </div>
+        </section>
+
+        {/* Placement Services Section */}
+        <section className="container mx-auto px-4 py-16">
+          <div className="text-center mb-12">
+            <h2 className="text-4xl font-bold text-gray-900 mb-4">
+              Resident Placement Services
+            </h2>
+            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
+              Bridge the gap between hospitals, rehab facilities, and AFH providers with our systematic matching platform
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+              <div className="text-4xl mb-4">🏥</div>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">For Hospitals & Rehab Facilities</h3>
+              <p className="text-gray-600 mb-4">
+                Quickly place patients requiring outside accommodations. Find appropriate AFH providers based on care needs, 
+                payment types, and availability.
+              </p>
+              <ul className="text-sm text-gray-600 space-y-2">
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Fast matching algorithm</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Real-time availability</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Priority-based placement</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+              <div className="text-4xl mb-4">👥</div>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">For Case Managers</h3>
+              <p className="text-gray-600 mb-4">
+                Manage multiple residents efficiently. Track placements, monitor match quality, and ensure timely 
+                transitions from facilities to AFH homes.
+              </p>
+              <ul className="text-sm text-gray-600 space-y-2">
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Centralized dashboard</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Resident management</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Match tracking</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow">
+              <div className="text-4xl mb-4">🏠</div>
+              <h3 className="text-xl font-bold text-gray-900 mb-3">For AFH Providers</h3>
+              <p className="text-gray-600 mb-4">
+                Maintain stable resident admissions. Receive qualified matches based on your facility's capabilities, 
+                specialties, and current availability.
+              </p>
+              <ul className="text-sm text-gray-600 space-y-2">
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Qualified referrals</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Profile management</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="text-green-500 mr-2">✓</span>
+                  <span>Availability updates</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="text-center">
+            <a
+              href="/placement"
+              className="inline-block px-8 py-4 bg-gradient-to-r from-blue-600 to-purple-600 text-white rounded-xl font-bold text-lg hover:from-blue-700 hover:to-purple-700 transition-all duration-200 shadow-xl hover:shadow-2xl transform hover:-translate-y-1"
+            >
+              Get Started with Placement Matching
+            </a>
           </div>
         </section>
 

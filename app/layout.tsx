@@ -10,8 +10,8 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "AFH Provider Matching - Centralia, WA",
-  description: "Match AFH potential homes to prospective or active providers seeking opportunities in Centralia, WA",
+  title: "AFH Resident Placement Services - Matchmaking Platform",
+  description: "Systematically match patients from hospitals, rehab facilities, and other sources with appropriate Adult Family Home providers. Streamline the placement process for case managers, hospital managers, and AFH providers.",
 };
 
 export default function RootLayout({
